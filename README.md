@@ -31,11 +31,11 @@ The shared packages provide reusable platform primitives:
 - `@moritzbrantner/electron-preferences`
 - `@moritzbrantner/electron-window-state`
 
-The app layer composes those packages in [create-desktop-platform.ts](/home/moenarch/moritzbrantner/electron-template/src/platform/main/create-desktop-platform.ts:163) and keeps product-specific behavior, like the upload queue, outside the reusable packages until it proves worth extracting.
+The app layer composes those packages in [create-desktop-platform.ts](./src/platform/main/create-desktop-platform.ts) and keeps product-specific behavior, like the upload queue, outside the reusable packages until it proves worth extracting.
 
-The standalone repo contract lives in [app.manifest.ts](/home/moenarch/moritzbrantner/electron-template/app.manifest.ts:1). It defines repo-level metadata such as `entryWorkspace`, deployment runtime, and the real shared package set. It does not imply an upstream sync relationship.
+The standalone repo contract lives in [app.manifest.ts](./app.manifest.ts). It defines repo-level metadata such as `entryWorkspace`, deployment runtime, and the real shared package set. It does not imply an upstream sync relationship.
 
-See [docs/architecture.md](/home/moenarch/moritzbrantner/electron-template/docs/architecture.md:1) for the package boundary rules.
+See [docs/architecture.md](./docs/architecture.md) for the package boundary rules.
 See [SCAFFOLD_ALIGNMENT.md](./SCAFFOLD_ALIGNMENT.md) for the scaffold-family alignment contract.
 
 ## Storage
